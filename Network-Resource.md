@@ -23,7 +23,9 @@ resource "infoblox_network" "net2" {
 #### Argument Reference
 The following arguments are supported:
 * `network` - (Required) - (String) - The network address, in IPv4 Address/CIDR format.
-The field also supports automatic selection of the next available network with selected CIDR in the specified network or network container. You can specify the network or network container in the following ways:
+The field also supports automatic selection of the next available network with selected CIDR in the specified network or network container.
+ 
+You can specify the network or network container in the following ways:
 
 Using a network or network container WAPI reference:
 
