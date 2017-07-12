@@ -39,6 +39,7 @@ resource "infoblox_zone_auth" "paas_forward_zone" {
       },
     ]
 }
+
 resource "infoblox_zone_auth" "paas_reverse_zone" {
   fqdn = "192.168.234.0/24"
   comment = "Created a reverse zone and updated it."
