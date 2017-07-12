@@ -2,7 +2,7 @@ The CNAME_Record resource allows for the creation and management of a CNAME_Reco
 #### Example Usage
 ```terra
 resource "infoblox_cname_record" "cname_record_demo" {
-       name = "cname_record_demo"
+       name = "cdtest.test-ovp.bskyb.com"
        canonical = "test-ovp.bskyb.com"
        comment = "Comment for cname record"
        view = "external"
