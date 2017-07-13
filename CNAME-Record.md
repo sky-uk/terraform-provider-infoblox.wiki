@@ -5,7 +5,7 @@ resource "infoblox_cname_record" "cname_record_demo" {
        name = "cdtest.test-ovp.bskyb.com"
        canonical = "test-ovp.bskyb.com"
        comment = "Comment for cname record"
-       view = "external"
+       view = "default"
        ttl = 500
 }
 ```
