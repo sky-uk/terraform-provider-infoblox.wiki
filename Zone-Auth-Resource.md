@@ -109,4 +109,13 @@ The following arguments are supported:
 
 * `soaretry` - (Optional, Default = empty) - (Int) - This indicates how long a secondary server must wait before attempting to recontact the primary server after a connection failure between the two servers occurs.
 
-* `allowupdate` - (Optional, Default = empty) - (Struct) - Determines whether dynamic DNS updates are allowed from a named ACL, or from a list of IPv4/IPv6 addresses, networks, and TSIG keys for the hosts.
+* `allowupdate` - (Optional, Default = empty) - (Struct) - Determines whether dynamic DNS updates are allowed from a named ACL, or from a list of IPv4/IPv6 addresses, networks, and TSIG keys for the hosts. Either an 'Address ac' struct or a 'TSIG ac' struct array.
+    - `addressac`:
+        + `address` - (String) - The address this rule applies to or “Any”.
+        + `permission` - (String) - The permission to use for this address. Allowed values = ALLOW or DENY
+    - `tsigac`:
+        + `tsigkey` - (Optional, Default = empty) - (String) - A generated TSIG key. If the external primary server is a NIOS appliance running DNS One 2.x code, this can be set to :2xCOMPAT.
+        + `tsigkeyalgorithm` - (Optional, Default = "HMAC-MD5")- (String) - The TSIG key algorithm. Accepted values are: "HMAC-MD5" or "HMAC-SHA256"
+        + `tsigkeyname` - (Optional, Default = empty) - (String) - The name of the TSIG key. If 2.x TSIG compatibility is used, this is set to ‘tsig_xfer’ on retrieval, and ignored on insert or update.
+        + `usetsigkeyname` - (Optional, Default = false) - (Bool) - Use flag for: "tsigkeyname"
+ 
