@@ -4,14 +4,16 @@ Example usage
 
 ```
 resource "infoblox_dhcp_range" "ExampleRange" {
-        network = "10.0.0.0/24"
-	network_view = "default"
-	start = "10.154.0.30"
-	end = "10.154.0.40"
-	member = {
-		ipv4_addr = "10.154.34.10"
-		name  = "s1ifb000.devops.int.ovp.bskyb.com"
-	}
-	server_association = "MEMBER"
+        name = "my new network range extended"
+        comment = "this is a comment updated"
+        network = "10.10.10.0/24"
+        network_view = "default"
+        start = "10.10.10.20"
+        end = "10.10.10.45"
+        member = {
+                ipv4_addr = "10.93.58.10"
+                name  = "s1ins01.devops.int.ovp.bskyb.com"
+        }
+        server_association = "MEMBER"
 }
 ```
