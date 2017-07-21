@@ -83,7 +83,8 @@ If you specify a network view for automatic network selection, you should also a
 
 * `updatednsonleaserenewal` - (Optional, Default = false) - (Bool) - This field controls whether the DHCP server updates DNS when a DHCP lease is renewed.
 
-* `option` - (Optional) - (Struct) - An option sets the value of a DHCP option that has been defined in an option space. DHCP options describe network configuration settings and various services available on the network. These options occur as variable-length fields at the end of DHCP messages. Requires `use_options` to be enabled.
+* `option` - (Optional) - (Struct) - An option sets the value of a DHCP option that has been defined in an option space. DHCP options describe network configuration settings and various services available on the network. These options occur as variable-length fields at the end of DHCP messages. Requires `use_options` to be enabled. These are options set by IANA and are a industry standard for DHCP servers, the complete ,list of options and their meaning is available here https://www.iana.org/assignments/bootp-dhcp-parameters/bootp-dhcp-parameters.xhtml
+
     - `name` - (Optional, Default = undefined) - (String) - Name of the DHCP option.
     - `num` - (Optional, Default = undefined) - (Int) - The code of the DHCP option.
     - `useoption` - (Optional, Default = true) - (Boolean) - Only applies to special options that are displayed separately from other options and have a use flag.
