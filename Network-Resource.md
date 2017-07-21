@@ -4,7 +4,7 @@ The A_Record resource allows for the creation and management of a A_Record on in
 resource "infoblox_network" "net2" {
      comment = "My awesome network"
      network = "172.17.10.0/24"
-     use_option=true
+     use_options=true
      option {
             name = "routers"
             num = 3
