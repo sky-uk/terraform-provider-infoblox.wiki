@@ -4,7 +4,7 @@ Example usage
 
 ```
 resource "infoblox_dhcp_range" "ExampleRange" {
-        network = "%s"
+        network = "10.0.0.0/24"
 	network_view = "default"
 	start = "10.154.0.30"
 	end = "10.154.0.40"
