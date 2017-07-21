@@ -1,0 +1,1 @@
+This resource ties to the network resource.
