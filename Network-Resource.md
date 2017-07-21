@@ -89,6 +89,6 @@ If you specify a network view for automatic network selection, you should also a
     - `num` - (Optional, Default = undefined) - (Int) - The code of the DHCP option.
     - `useoption` - (Optional, Default = true) - (Boolean) - Only applies to special options that are displayed separately from other options and have a use flag.
     - `value` - (Optional) - (String) - Value of the DHCP option
-    - `vendorclass` - (Optional, Default = "DHCP") - (String) - The name of the space this DHCP option is associated to.
+    - `vendorclass` - (Optional, Default = "DHCP") - (String) - The name of the vendor class, this is documented in the IANA RFCs and the aim of the option is to provide hardware vendor specific configuration settings, the default value is "DHCP" .
 
 * `use_options` - (Optional, Default = false) - (Bool) - Use flag for: option(s)
