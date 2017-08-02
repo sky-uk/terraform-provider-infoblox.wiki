@@ -24,4 +24,4 @@ The following arguments are supported:
 * `disable` - (Optional, Default: false) - (Boolean) - Whether the Admin Group should be disabled
 * `access-method` - (Optional, Default: ["GUI", "API", "TAXII"]) - ([]string) - A list of methods which may be used to access Infoblox or send Taxii messages to an Infoblox appliance. 
 * `email-addresses` - (Optional, Default: empty) - ([]string) - A list of email addresses to associate with the Admin Group
-& `roles` - (Optional, Default: empty) - ([]string) - A list of roles to associate with the Admin Group
+* `roles` - (Optional, Default: empty) - ([]string) - A list of roles to associate with the Admin Group
