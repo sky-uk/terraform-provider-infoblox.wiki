@@ -1,6 +1,6 @@
 The Admin Group resource may be used to create and manage Infoblox Admin Groups. 
 
-**Example Template
+## Example Template
 
 ```
 resource "infoblox_admin_group" "example-group" {
@@ -14,7 +14,7 @@ resource "infoblox_admin_group" "example-group" {
 }
 ```
 
-**Argument Reference
+## Argument Reference
 
 The following arguments are supported:
 
