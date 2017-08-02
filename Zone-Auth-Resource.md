@@ -83,7 +83,7 @@ resource "infoblox_zone_auth" "paas_reverse_zone" {
 #### Argument Reference
 The following arguments are supported:
 
-* `fqdn` - (Required) - (String) - he name of this DNS zone. For a reverse zone, this is in “address/cidr” format. For other zones, this is in FQDN format. This value can be in unicode format. Note that for a reverse zone, the corresponding zoneformat value should be set.
+* `fqdn` - (Required) - (String) - the name of this DNS zone. For a reverse zone, this is in “address/cidr” format. For other zones, this is in FQDN format. This value can be in unicode format. Note that for a reverse zone, the corresponding zoneformat value should be set.
 
 * `view` - (Optional, Default = "default") - (String) - The name of the DNS view in which the zone resides. Example “external”.
 
