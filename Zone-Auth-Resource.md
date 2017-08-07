@@ -91,6 +91,8 @@ The following arguments are supported:
 
 * `zoneformat` - (Optional, Default = "FORWARD") - (String) - Determines the format of this zone. Cannot be updated. Valied values are: FORWARD, IPV4, IPV6
 
+* `restart_if_needed` - (Optional, Default = false) - (Bool) - Restarts the member service. The default value is False. Not readable.
+
 * `prefix` - (Optional, Default = empty) - (String) - The RFC2317 prefix value of this DNS zone. Use this field only when the netmask is greater than 24 bits; that is, for a mask between 25 and 31 bits. Enter a prefix, such as the name of the allocated address block. The prefix can be alphanumeric characters, such as 128/26 , 128-189 , or sub-B.
 
 * `disable` - (Optional, Default = false) - (Bool) - Determines whether a zone is disabled or not. When this is set to False, the zone is enabled.
@@ -99,7 +101,23 @@ The following arguments are supported:
 
 * `dnsintegritymember` - (Optional, Default = empty) - (String) - The Grid member that performs DNS integrity checks for this zone.
 
+* `externalprimaries` - (Optional, default = empty) - ([]struct)) - The primary preference list with Grid member names and/or External Server structs for this member.
+
+* `externalsecondaries` - (Optional, default = empty) - ([]struct) - The list of external secondary servers.
+
+* `gridprimary` - (Optional, default = empty) - ([]struct) - The grid primary servers for this zone.
+
+* `gridsecondaries` - (Optional, default = empty) - ([]struct) - The list with Grid members that are secondary servers for this zone.
+
 * `locked` - (Optional, Default = false) - (Bool) - If you enable this flag, other administrators cannot make conflicting changes. This is for administration purposes only. The zone will continue to serve DNS data even when it is locked.
+
+* `lockedby` - (Optional, Default = empty) - (string) - The name of a superuser or the administrator who locked this zone (read-only)
+
+* `networkview` - (Computed) - (string) - The name of the network view in which this zone resides (read-only)
+
+* `nsgroup` - (Optional, Computed) - (string) - The name server group that serves DNS for this zone.
+
+* `soaserialnumber` - (Optional, Computed) - (Int) - The SOA serial number to be used in conjunction with set_soa_serial_number (read-only)
 
 * `soattl` - (Optional, Default = empty) - (Int) - The Time to Live (TTL) value of the SOA record of this zone. This value is the number of seconds that data is cached.
 
