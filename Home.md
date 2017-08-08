@@ -7,5 +7,6 @@ Infoblox Resources
 * [CNAME Record Resource](https://github.com/sky-uk/terraform-provider-infoblox/wiki/CNAME-Record)
 * [SRV Record Resource](https://github.com/sky-uk/terraform-provider-infoblox/wiki/SRV-Record)
 * [TXT Record Resource](https://github.com/sky-uk/terraform-provider-infoblox/wiki/TXT-Record)
+* [NS Record Resource](https://github.com/sky-uk/terraform-provider-infoblox/wiki/NS-Record)
 * [Network Resource](https://github.com/sky-uk/terraform-provider-infoblox/wiki/Network-Resource)
 * [Zone Auth Resource](https://github.com/sky-uk/terraform-provider-infoblox/wiki/Zone-Auth-Resource)
