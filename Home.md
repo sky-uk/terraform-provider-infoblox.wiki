@@ -4,6 +4,7 @@ Infoblox Resources
 * [Home](https://github.com/sky-uk/terraform-provider-infoblox/wiki)
 * [Admin Group Resource](https://github.com/sky-uk/terraform-provider-infoblox/wiki/Admin-Group)
 * [Admin Role Resource](https://github.com/sky-uk/terraform-provider-infoblox/wiki/Admin-Role)
+* [Permission Resource](https://github.com/sky-uk/terraform-provider-infoblox/wiki/Permission-Resource)
 * [A Record Resource](https://github.com/sky-uk/terraform-provider-infoblox/wiki/A-Record)
 * [CNAME Record Resource](https://github.com/sky-uk/terraform-provider-infoblox/wiki/CNAME-Record)
 * [SRV Record Resource](https://github.com/sky-uk/terraform-provider-infoblox/wiki/SRV-Record)
