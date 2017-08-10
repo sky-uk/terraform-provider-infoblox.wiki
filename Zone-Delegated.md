@@ -6,7 +6,7 @@ Fields description
 * zoneformat - Defaults to "FORWARD" this is the zone format that we are using, could also be IPV4 or IPV6
 * comment - Comment on the zone 
 * disable - Controls if the zone is disabled on not
-* delegates - Tells infoblox about which servers to delegate the queries to. 
+* delegateto - Tells infoblox about which servers to delegate the queries to. 
 
 ## Example terraform template
 ```
