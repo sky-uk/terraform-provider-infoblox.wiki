@@ -2,11 +2,11 @@ The Zone Delegated resource allows users to setup delegations between infoblox a
 
 Fields description 
 
-* fqdn - FQDN of the zone that we are delegating 
-* zoneformat - Defaults to "FORWARD" this is the zone format that we are using, could also be IPV4 or IPV6
-* comment - Comment on the zone 
-* disable - Controls if the zone is disabled on not
-* delegateto - Tells infoblox about which servers to delegate the queries to. 
+* `fqdn` - (required) FQDN of the zone that we are delegating 
+* `zoneformat` - (optional) Defaults to "FORWARD" this is the zone format that we are using, could also be IPV4 or IPV6
+* `comment` - (optional) Comment on the zone 
+* `disable` - (optional) Controls if the zone is disabled on not
+* `delegates` - (required) Tells infoblox about which servers to delegate the queries to. 
 
 ## Example terraform template
 ```
