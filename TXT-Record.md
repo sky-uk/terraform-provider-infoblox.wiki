@@ -1,7 +1,7 @@
 The TXT_Record resource allows for the creation and management of a TXT_Record on infoblox.
 #### Example Usage
 ```terra
-resource "infoblox_txt_record" "txt_record_demo" {
+resource "infoblox_txtrecord" "txt_record_demo" {
        name = "testrecord.test-ovp.bskyb.com"
        text = "some text"
        comment = "Comment for txt record"
