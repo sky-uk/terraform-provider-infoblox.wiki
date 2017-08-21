@@ -23,14 +23,12 @@ resource "infoblox_ns_group_auth" “example” {
     ]
     grid_secondaries = [
         {
-            gridreplicate = false
             lead = false
             name = “ns2.example.com”
             enablepreferredprimaries = false
             stealth = false
         },
         {
-            gridreplicate = false
             lead = false
             name = “ns3.example.com”
             enablepreferredprimaries = false
