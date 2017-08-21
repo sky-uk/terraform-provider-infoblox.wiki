@@ -18,7 +18,7 @@ Fields description
    FORWARD
    IPV4
    IPV6
-
+* `nsgroup` - (optional) The delegation NS group bound with delegated zone.
 * `view` - (optional) DNS view for this zone 
 
 ## Example terraform template
