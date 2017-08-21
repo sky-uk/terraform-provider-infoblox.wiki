@@ -43,5 +43,5 @@ resource "infoblox_ns_group_auth" “example” {
 
 The following arguments are supported:
 
-* `name` - (Required, Default: none) - (String) - The name of the Admin Group
+* `name` - (Required, Default: none) - (String) - The name of the name server group
 * `comment` - (Optional, Default: empty) - (String) - Comment field
