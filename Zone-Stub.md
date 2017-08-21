@@ -27,3 +27,5 @@ Use this field only when the netmask is greater than 24 bits; that is, for a mas
     FORWARD
     IPV4
     IPV6
+
+* `view` - (optional) - The name of the DNS view in which the zone resides
