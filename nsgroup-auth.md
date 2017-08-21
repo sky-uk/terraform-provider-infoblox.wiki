@@ -53,3 +53,14 @@ The following arguments are supported:
 * `external_secondaries` - (Optional, Default: empty) - (External Server array) - A list of external secondary servers. See 'External server array' below for details of values which can be set.
 * `grid_primary` - (Optional, Default: empty) - (Grid Member array) - The grid primary servers for this group. See 'Grid Member array' below for details of values which can be set.
 * `grid_secondaries` - (Optional, Default: empty) - (Grid Member array) - The list with Grid members that are secondary servers for this group. See 'Grid Member array' below for details of values which can be set.
+
+### External Server Array attributes
+
+* `address` - (Required, Default: none) - (String) - The IP address of the external server.
+* `name` - (Required, Default: none) - (String) - A resolvable domain name for the external DNS server.
+* `stealth` - (Optional, Default: false) - (Boolean) - Set this flag to hide the NS record for the primary name server from DNS queries.
+* `tsig_key` - (Optional, Default: empty) - (String) - A generated TSIG key.
+* `tsig_key_alg` - (Optional, Default: none) - (String) - The TSIG key algorithm. Either `HMAC-MD5` or `HMAC-SHA256`.
+* `tsig_key_name` - (Optional, Default: empty) - (String) - The name of the TSIG key.
+* `use_tsig_key_name` - (Optional, Default: false) - (Boolean) - Use flag for the tsig_key_name.
+
