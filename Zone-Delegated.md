@@ -6,7 +6,20 @@ Fields description
 * `zoneformat` - (optional) Defaults to "FORWARD" this is the zone format that we are using, could also be IPV4 or IPV6
 * `comment` - (optional) Comment on the zone 
 * `disable` - (optional) Controls if the zone is disabled on not
-* `delegates` - (required) Tells infoblox about which servers to delegate the queries to. 
+* `delegateto` - (required) Tells infoblox about which servers to delegate the queries to. 
+* `delegatettl` - (optional) The ttl for the delegation 
+* `disable` - (optional)  Is the delegation zone disabled 
+* `fqdn` - (optional) The FQDN for the zone that is being delegated
+* `locked` - (optional) Is the record locked to prevent changes
+* `usedelegatedttl` - (optional) Boolean that tells infoblox to use the delegated ttl 
+* `zoneformat` - (optional) Determines the format of this zone.
+
+ Valid values are:
+   FORWARD
+   IPV4
+   IPV6
+
+* `view` - (optional) DNS view for this zone 
 
 ## Example terraform template
 ```
