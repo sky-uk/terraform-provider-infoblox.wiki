@@ -14,7 +14,7 @@ Fields description
 * `usedelegatedttl` - (optional) Boolean that tells infoblox to use the delegated ttl 
 * `zoneformat` - (optional) Determines the format of this zone.
 
- Valid values are:
+   Valid values are:
    FORWARD
    IPV4
    IPV6
