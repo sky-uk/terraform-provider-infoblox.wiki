@@ -10,10 +10,8 @@ resource "infoblox_zone_stub" "stub1" {
   stub_from = [{
           name="dns1.example.com"
           address="1.1.1.1"
-          }
-  ]
+          }]
 }
-
 ```
 
 #### Argument Reference : 
