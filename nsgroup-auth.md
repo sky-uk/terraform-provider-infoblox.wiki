@@ -1,5 +1,7 @@
 The Name Server Group Auth resource may be used to manage Name Server Groups for authoritative zones.
 
+**NOTE: resource is pending a fix and hasn't been merged into master yet**
+
 ## Example template
 
 This is an example of one possible configuration. It would be useful when creating a secondary zone. 
