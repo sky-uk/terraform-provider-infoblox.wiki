@@ -48,3 +48,9 @@ The following arguments are supported:
 
 * `name` - (Required, Default: none) - (String) - The name of the name server group
 * `comment` - (Optional, Default: empty) - (String) - Comment field
+* `grid_default_group` - (Optional, Default: false) - (Boolean) - Determines whether or not this group is the grid default name server group. When this value is set the existing default group will cease to be the default. When deleting the resource another group must be set to the default prior to deletion. 
+* `use_external_primary` - (Optional, Default: false) - (Boolean) - This flag controls whether the group is using an external primary.
+* `external_primaries` - (Optional, Default: empty) - (Array) - A list of external primary servers. See below for values which can be used within the array.
+* `external_secondaries` - (Optional, Default: empty) - (Array) - A list of external secondary servers. See below for values which can be used within the array.
+* `grid_primary` - (Optional, Default: empty) - Array - The grid primary servers for this group. See below for values which can be used within the array.
+* `grid_secondaries` - (Optional, Default: empty) - Array - The list with Grid members that are secondary servers for this group. See below for values which can be used within the array.
