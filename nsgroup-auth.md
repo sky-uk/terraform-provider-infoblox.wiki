@@ -52,6 +52,7 @@ The following arguments are supported:
 * `grid_primary` - (Optional, Default: empty) - (Grid Member array) - The grid primary servers for this group. See 'Grid Member array' below for details of values which can be set.
 * `grid_secondaries` - (Optional, Default: empty) - (Grid Member array) - The list with Grid members that are secondary servers for this group. See 'Grid Member array' below for details of values which can be set.
 
+
 ### External Server Array attributes
 
 * `address` - (Required, Default: none) - (String) - The IP address of the external server.
@@ -62,3 +63,12 @@ The following arguments are supported:
 * `tsig_key_name` - (Optional, Default: empty) - (String) - The name of the TSIG key.
 * `use_tsig_key_name` - (Optional, Default: false) - (Boolean) - Use flag for the tsig_key_name.
 
+
+### Grid Member attributes
+
+* `enable_preferred_primaries` - (Optional, Default: false) - (Boolean) - This flag represents whether the preferred_primaries field values of this member are used.
+* `grid_replicate` - (Optional, Default: false) - (Boolean) - The flag represents DNS zone transfers if set to True, and ID Grid Replication if set to False. This flag is ignored if the struct is specified as part of a stub zone or if it is set as grid_member in an authoritative zone.
+* `lead` - (Optional, Default: false) - (Boolean) - This flag controls whether the Grid lead secondary server performs zone transfers to non lead secondaries. This flag is ignored if the struct is specified as grid_member in an authoritative zone.
+* `name` - (Required, Default: none) - (String) - The grid member name.
+* `stealth` - (Optional, Default: false) - (Boolean) - This flag governs whether the specified Grid member is in stealth mode or not. If set to True, the member is in stealth mode.
+* `preferred_primaries` - (Optional, Default: none) - (External Server Array) - The primary preference list with Grid member names and/or External Server structs for this member. See 'External server array' below for details of values which can be set.
