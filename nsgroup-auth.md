@@ -14,7 +14,6 @@ resource "infoblox_ns_group_auth" “example” {
         {
             address = “10.0.0.2”
             name = “ns1.example.com”
-            shared_with_ms_parent_delegation = false
             stealth = false
             tsig_key = "dFghJkcXb5tyUio3eWo021=="
             tsig_key_alg = "HMAC-SHA256"
