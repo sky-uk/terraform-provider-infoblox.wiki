@@ -1,6 +1,9 @@
 The Name Server Group Auth resource may be used to manage Name Server Groups for authoritative zones.
 
 ## Example template
+
+This is an example of one possible configuration. It would be useful when creating a secondary zone. 
+
 ```
 resource "infoblox_ns_group_auth" “example” {
     name = “example-ns-group”
