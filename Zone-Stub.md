@@ -2,7 +2,17 @@ This resource allow users to set up and manage Stub zones using the terraform pr
 
 #### Usage example :
 ```
-
+resource "infoblox_zone_stub" "stub1" {
+  fqdn = "stub1.example.com"
+  comment = "this is a stub zone"
+  disable = false
+  locked = false
+  stub_from = [{
+          name="dns1.example.com"
+          address="1.1.1.1"
+          }
+  ]
+}
 
 ```
 
