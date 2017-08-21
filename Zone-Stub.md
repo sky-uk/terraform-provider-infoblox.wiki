@@ -19,4 +19,11 @@ This resource allow users to set up and manage Stub zones using the terraform pr
 * `prefix` - optional - The RFC2317 prefix value of this DNS zone.
 Use this field only when the netmask is greater than 24 bits; that is, for a mask between 25 and 31 bits. Enter a prefix, such as the name of the allocated address block. The prefix can be alphanumeric characters, such as 128/26 , 128-189 , or sub-B.
 
-* `stub_from` - optional - The primary servers (masters) of this stub zone
+* `stub_from` - (required) - The primary servers (masters) of this stub zone
+* `stub_members` -  (optional) - The Grid member servers of this stub zone
+* `zoneformat` - (optional) - Determines the format of this zone - API default FORWARD
+
+    Valid values are:
+    FORWARD
+    IPV4
+    IPV6
