@@ -50,7 +50,7 @@ resource "infoblox_zone_auth" "paas_reverse_zone" {
   dns_integrity_enable = true
   dns_integrity_member = "s1ins01.devops.int.ovp.bskyb.com"
   locked = false
-  soa_ttl = 7200
+  soa_default_ttl = 7200
   soa_negative_ttl = 1100
   soa_refresh = 150
   soa_retry = 110
@@ -119,7 +119,7 @@ The following arguments are supported:
 
 * `soa_serial_number` - (Optional, Computed) - (Int) - The SOA serial number to be used in conjunction with set_soa_serial_number (read-only)
 
-* `soa_ttl` - (Optional, Default = empty) - (Int) - The Time to Live (TTL) value of the SOA record of this zone. This value is the number of seconds that data is cached.
+* `soa_default_ttl` - (Optional, Default = empty) - (Int) - The Time to Live (TTL) value of the SOA record of this zone. This value is the number of seconds that data is cached.
 
 * `soa_negative_ttl` - (Optional, Default = empty) - (Int) - The negative Time to Live (TTL) value of the SOA of the zone indicates how long a secondary server can cache data for “Does Not Respond” responses.
 
@@ -127,7 +127,7 @@ The following arguments are supported:
 
 * `soa_retry` - (Optional, Default = empty) - (Int) - This indicates how long a secondary server must wait before attempting to recontact the primary server after a connection failure between the two servers occurs.
 
-* `soa_expire` - (Optional, Default = 1 week) - (Int) - This setting defines the amount of time, in seconds, after which the secondary server stops giving out answers about the zone because the zone data is too old to be useful. The default is four week.
+* `soa_expire` - (Optional, Default = 4 week) - (Int) - This setting defines the amount of time, in seconds, after which the secondary server stops giving out answers about the zone because the zone data is too old to be useful. The default is four weeks.
 
 * `copy_xfer_to_notify` - (Optional, Default = false) - (Bool) - If this flag is set to True then copy allowed IPs from Allow Transfer to Also Notify. requires `use_copy_xfer_to_notify` set to true.
 
