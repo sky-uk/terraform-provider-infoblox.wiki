@@ -127,7 +127,7 @@ The following arguments are supported:
 
 * `soa_retry` - (Optional, Default = empty) - (Int) - This indicates how long a secondary server must wait before attempting to recontact the primary server after a connection failure between the two servers occurs.
 
-* `soa_expire` - (Optional, Default = 1 week) - (Int) - This setting defines the amount of time, in seconds, after which the secondary server stops giving out answers about the zone because the zone data is too old to be useful. The default is one week.
+* `soa_expire` - (Optional, Default = 1 week) - (Int) - This setting defines the amount of time, in seconds, after which the secondary server stops giving out answers about the zone because the zone data is too old to be useful. The default is four week.
 
 * `copy_xfer_to_notify` - (Optional, Default = false) - (Bool) - If this flag is set to True then copy allowed IPs from Allow Transfer to Also Notify. requires `use_copy_xfer_to_notify` set to true.
 
