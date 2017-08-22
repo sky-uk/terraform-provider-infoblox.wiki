@@ -4,17 +4,17 @@ The Zone_Auth resource allows for the creation and management of forward and rev
 resource "infoblox_zone_auth" "paas_forward_zone" {
   fqdn = "paas-testing.com"
   comment = "Created a forward zone and updated it again"
-  zoneformat = "FORWARD"
+  zone_format = "FORWARD"
   view = "default"
   disable = false
-  dnsintegrityenable = true
-  dnsintegritymember = "s1ins01.devops.int.ovp.bskyb.com"
+  dns_integrity_enable = true
+  dns_integrity_member = "s1ins01.devops.int.ovp.bskyb.com"
   locked = false
-  soattl = 1800
-  soanegativettl = 1200
-  soarefresh = 300
-  soaretry = 130
-  allowupdate = [
+  soa_ttl = 1800
+  soa_negative_ttl = 1200
+  soa_refresh = 300
+  soa_retry = 130
+  allow_update = [
       {
         type = "addressac"
         address = "192.168.234.11"
@@ -22,10 +22,10 @@ resource "infoblox_zone_auth" "paas_forward_zone" {
       },
       {
         type = "tsigac"
-        tsigkey = "0jnu3SdsMvzzlmTDPYTceA=="
-        tsigkeyalgorithm = "HMAC-SHA256"
-        tsigkeyname = "abc.key"
-        usetsigkeyname = true
+        tsig_key = "0jnu3SdsMvzzlmTDPYTceA=="
+        tsig_key_algorithm = "HMAC-SHA256"
+        tsig_key_name = "abc.key"
+        use_tsig_key_name = true
       },
       {
         type = "addressac"
@@ -43,18 +43,18 @@ resource "infoblox_zone_auth" "paas_forward_zone" {
 resource "infoblox_zone_auth" "paas_reverse_zone" {
   fqdn = "192.168.234.0/24"
   comment = "Created a reverse zone and updated it."
-  zoneformat = "IPV4"
+  zone_format = "IPV4"
   view = "default"
   prefix = "128/6"
   disable = false
-  dnsintegrityenable = true
-  dnsintegritymember = "s1ins01.devops.int.ovp.bskyb.com"
+  dns_integrity_enable = true
+  dns_integrity_member = "s1ins01.devops.int.ovp.bskyb.com"
   locked = false
-  soattl = 7200
-  soanegativettl = 1100
-  soarefresh = 150
-  soaretry = 110
-  allowupdate = [
+  soa_ttl = 7200
+  soa_negative_ttl = 1100
+  soa_refresh = 150
+  soa_retry = 110
+  allow_update = [
       {
         type = "addressac"
         address = "192.168.102.11"
@@ -62,10 +62,10 @@ resource "infoblox_zone_auth" "paas_reverse_zone" {
       },
       {
         type = "tsigac"
-        tsigkey = "0jnu3SdsMvzzlmTDPYTceA=="
-        tsigkeyalgorithm = "HMAC-SHA256"
-        tsigkeyname = "test.key"
-        usetsigkeyname = true
+        tsig_key = "0jnu3SdsMvzzlmTDPYTceA=="
+        tsig_key_algorithm = "HMAC-SHA256"
+        tsig_key_name = "test.key"
+        use_tsig_key_name = true
       },
       {
         type = "addressac"
@@ -89,7 +89,7 @@ The following arguments are supported:
 
 * `comment` - (Optional, Default = empty) - (String) - Comment for the zone; maximum 256 characters.
 
-* `zoneformat` - (Optional, Default = "FORWARD") - (String) - Determines the format of this zone. Cannot be updated. Valied values are: FORWARD, IPV4, IPV6
+* `zone_format` - (Optional, Default = "FORWARD") - (String) - Determines the format of this zone. Cannot be updated. Valied values are: FORWARD, IPV4, IPV6
 
 * `restart_if_needed` - (Optional, Default = false) - (Bool) - Restarts the member service. The default value is False. Not readable.
 
@@ -97,37 +97,45 @@ The following arguments are supported:
 
 * `disable` - (Optional, Default = false) - (Bool) - Determines whether a zone is disabled or not. When this is set to False, the zone is enabled.
 
-* `dnsintegrityenable` - (Optional, Default = false) - (Bool) - If this is set to True, DNS integrity check is enabled for this zone.
+* `dns_integrity_enable` - (Optional, Default = false) - (Bool) - If this is set to True, DNS integrity check is enabled for this zone.
 
-* `dnsintegritymember` - (Optional, Default = empty) - (String) - The Grid member that performs DNS integrity checks for this zone.
+* `dns_integrity_member` - (Optional, Default = empty) - (String) - The Grid member that performs DNS integrity checks for this zone.
 
-* `externalprimaries` - (Optional, default = empty) - ([]struct)) - The primary preference list with Grid member names and/or External Server structs for this member.
+* `external_primaries` - (Optional, default = empty) - ([]struct)) - The primary preference list with Grid member names and/or External Server structs for this member.
 
-* `externalsecondaries` - (Optional, default = empty) - ([]struct) - The list of external secondary servers.
+* `external_secondaries` - (Optional, default = empty) - ([]struct) - The list of external secondary servers.
 
-* `gridprimary` - (Optional, default = empty) - ([]struct) - The grid primary servers for this zone.
+* `grid_primary` - (Optional, default = empty) - ([]struct) - The grid primary servers for this zone.
 
-* `gridsecondaries` - (Optional, default = empty) - ([]struct) - The list with Grid members that are secondary servers for this zone.
+* `grid_secondaries` - (Optional, default = empty) - ([]struct) - The list with Grid members that are secondary servers for this zone.
 
 * `locked` - (Optional, Default = false) - (Bool) - If you enable this flag, other administrators cannot make conflicting changes. This is for administration purposes only. The zone will continue to serve DNS data even when it is locked.
 
-* `lockedby` - (Optional, Default = empty) - (string) - The name of a superuser or the administrator who locked this zone (read-only)
+* `locked_by` - (Optional, Default = empty) - (string) - The name of a superuser or the administrator who locked this zone (read-only)
 
-* `networkview` - (Computed) - (string) - The name of the network view in which this zone resides (read-only)
+* `network_view` - (Computed) - (string) - The name of the network view in which this zone resides (read-only)
 
-* `nsgroup` - (Optional, Computed) - (string) - The name server group that serves DNS for this zone.
+* `ns_group` - (Optional, Computed) - (string) - The name server group that serves DNS for this zone.
 
-* `soaserialnumber` - (Optional, Computed) - (Int) - The SOA serial number to be used in conjunction with set_soa_serial_number (read-only)
+* `soa_serial_number` - (Optional, Computed) - (Int) - The SOA serial number to be used in conjunction with set_soa_serial_number (read-only)
 
-* `soattl` - (Optional, Default = empty) - (Int) - The Time to Live (TTL) value of the SOA record of this zone. This value is the number of seconds that data is cached.
+* `soa_ttl` - (Optional, Default = empty) - (Int) - The Time to Live (TTL) value of the SOA record of this zone. This value is the number of seconds that data is cached.
 
-* `soanegativettl` - (Optional, Default = empty) - (Int) - The negative Time to Live (TTL) value of the SOA of the zone indicates how long a secondary server can cache data for “Does Not Respond” responses.
+* `soa_negative_ttl` - (Optional, Default = empty) - (Int) - The negative Time to Live (TTL) value of the SOA of the zone indicates how long a secondary server can cache data for “Does Not Respond” responses.
 
-* `soarefresh` - (Optional, Default = empty) - (Int) - This indicates the interval at which a secondary server sends a message to the primary server for a zone to check that its data is current, and retrieve fresh data if it is not.
+* `soa_refresh` - (Optional, Default = empty) - (Int) - This indicates the interval at which a secondary server sends a message to the primary server for a zone to check that its data is current, and retrieve fresh data if it is not.
 
-* `soaretry` - (Optional, Default = empty) - (Int) - This indicates how long a secondary server must wait before attempting to recontact the primary server after a connection failure between the two servers occurs.
+* `soa_retry` - (Optional, Default = empty) - (Int) - This indicates how long a secondary server must wait before attempting to recontact the primary server after a connection failure between the two servers occurs.
 
-* `allowupdate` - (Optional, Default = empty) - (Struct) - Determines whether dynamic DNS updates are allowed from a named ACL, or from a list of IPv4/IPv6 addresses, networks, and TSIG keys for the hosts. Either an 'Address ac' struct or a 'TSIG ac' struct array.
+* `soa_expire` - (Optional, Default = 1 week) - (Int) - This setting defines the amount of time, in seconds, after which the secondary server stops giving out answers about the zone because the zone data is too old to be useful. The default is one week.
+
+* `copy_xfer_to_notify` - (Optional, Default = false) - (Bool) - If this flag is set to True then copy allowed IPs from Allow Transfer to Also Notify. requires `use_copy_xfer_to_notify` set to true.
+
+* `use_copy_xfer_to_notify` - (Optional, Default = false) - (Bool) - Use flag for: `copy_xfer_to_notify`.
+
+* `use_check_names_policy` - (Optional, Default = false) - (Bool) - Apply policy to dynamic updates and inbound zone transfers (This value applies only if the host name restriction policy is set to “Strict Hostname Checking”.)
+
+* `allow_update` - (Optional, Default = empty) - (Struct) - Determines whether dynamic DNS updates are allowed from a named ACL, or from a list of IPv4/IPv6 addresses, networks, and TSIG keys for the hosts. Either an 'Address ac' struct or a 'TSIG ac' struct array.
     - `addressac`:
         + `address` - (String) - The address this rule applies to or “Any”.
         + `permission` - (String) - The permission to use for this address. Allowed values = ALLOW or DENY
@@ -137,3 +145,14 @@ The following arguments are supported:
         + `tsigkeyname` - (Optional, Default = empty) - (String) - The name of the TSIG key. If 2.x TSIG compatibility is used, this is set to ‘tsig_xfer’ on retrieval, and ignored on insert or update.
         + `usetsigkeyname` - (Optional, Default = false) - (Bool) - Use flag for: "tsigkeyname"
  
+* `allow_transfer` - (Optional, Default = empty) - (Struct) - Determines whether zone transfers are allowed from a named ACL, or from a list of IPv4/IPv6 addresses, networks, and TSIG keys for the hosts.
+    - `addressac`:
+        + `address` - (String) - The address this rule applies to or “Any”.
+        + `permission` - (String) - The permission to use for this address. Allowed values = ALLOW or DENY
+    - `tsigac`:
+        + `tsigkey` - (Optional, Default = empty) - (String) - A generated TSIG key. If the external primary server is a NIOS appliance running DNS One 2.x code, this can be set to :2xCOMPAT.
+        + `tsigkeyalgorithm` - (Optional, Default = "HMAC-MD5")- (String) - The TSIG key algorithm. Accepted values are: "HMAC-MD5" or "HMAC-SHA256"
+        + `tsigkeyname` - (Optional, Default = empty) - (String) - The name of the TSIG key. If 2.x TSIG compatibility is used, this is set to ‘tsig_xfer’ on retrieval, and ignored on insert or update.
+        + `usetsigkeyname` - (Optional, Default = false) - (Bool) - Use flag for: "tsigkeyname"
+ 
+
