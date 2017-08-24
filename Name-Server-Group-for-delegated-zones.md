@@ -12,6 +12,10 @@ resource "infoblox_ns_group_delegation" "example" {
       name = "ns1.example.com"
       address = "192.168.0.3"
     },
+    {
+      name = "ns2.example.com"
+      address = "192.168.1.3"
+    },
   ]
 }
 
