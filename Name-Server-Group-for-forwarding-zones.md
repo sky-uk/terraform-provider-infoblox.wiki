@@ -31,8 +31,8 @@ resource "infoblox_ns_group_forward" "example" {
 
 The following arguments are supported:
 
-* `name` - (Required, Default: none) - (String) - The name of the name server group
-* `comment` - (Optional, Default: empty) - (String) - Comment field
+* `name` - (Required, Default: none) - (String) - The name of the name server group.
+* `comment` - (Optional, Default: empty) - (String) - Comment field.
 * `forwarding_servers` - (Required, Default: empty) - (Forwarding Member Server Array) - Contains per-Grid-member forwarding configuration. See `Forwarding Member Server Array` below for details.
 
 ### Forwarding Member Server Array attributes
