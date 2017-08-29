@@ -5,7 +5,7 @@ Infoblox Resources
 * [Admin Group Resource](https://github.com/sky-uk/terraform-provider-infoblox/wiki/Admin-Group)
 * [Admin Role Resource](https://github.com/sky-uk/terraform-provider-infoblox/wiki/Admin-Role)
 * [Name Server Group for authoritative zones](https://github.com/sky-uk/terraform-provider-infoblox/wiki/Name-Server-Group-for-authoritative-zones)
-* [Name Server Group for delegated zones](https://github.com/sky-uk/terraform-provider-infoblox/wiki/nsgroup-delegation)
+* [Name Server Group for delegated zones](https://github.com/sky-uk/terraform-provider-infoblox/wiki/Name-Server-Group-for-delegated-zones)
 * [Name Server Group for forwarding zones](https://github.com/sky-uk/terraform-provider-infoblox/wiki/nsgroup-forward)
 * [Permission Resource](https://github.com/sky-uk/terraform-provider-infoblox/wiki/Permission-Resource)
 * [A Record Resource](https://github.com/sky-uk/terraform-provider-infoblox/wiki/A-Record)
