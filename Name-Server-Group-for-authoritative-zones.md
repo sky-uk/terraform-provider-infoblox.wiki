@@ -45,8 +45,8 @@ resource "infoblox_ns_group_auth" “example” {
 
 The following arguments are supported:
 
-* `name` - (Required, Default: none) - (String) - The name of the name server group
-* `comment` - (Optional, Default: empty) - (String) - Comment field
+* `name` - (Required, Default: none) - (String) - The name of the name server group.
+* `comment` - (Optional, Default: empty) - (String) - Comment field.
 * `grid_default_group` - (Optional, Default: false) - (Boolean) - Determines whether or not this group is the grid default name server group. When this attribute is set, the existing default group will cease to be the default. Prior to deleting the default name server group another name server group must be set to the default name server group. 
 * `use_external_primary` - (Optional, Default: false) - (Boolean) - This flag controls whether the group is using an external primary.
 * `external_primaries` - (Optional, Default: empty) - (External Server array) - A list of external primary servers. See 'External server array' below for attributes which can be set.
