@@ -49,10 +49,10 @@ The following arguments are supported:
 * `comment` - (Optional, Default: empty) - (String) - Comment field
 * `grid_default_group` - (Optional, Default: false) - (Boolean) - Determines whether or not this group is the grid default name server group. When this attribute is set, the existing default group will cease to be the default. Prior to deleting the default name server group another name server group must be set to the default name server group. 
 * `use_external_primary` - (Optional, Default: false) - (Boolean) - This flag controls whether the group is using an external primary.
-* `external_primaries` - (Optional, Default: empty) - (External Server array) - A list of external primary servers. See 'External server array' below for details of attributes which can be set.
-* `external_secondaries` - (Optional, Default: empty) - (External Server array) - A list of external secondary servers. See 'External server array' below for details of attributes which can be set.
-* `grid_primary` - (Optional, Default: empty) - (Grid Member array) - The grid primary servers for this group. See 'Grid Member array' below for details of attributes which can be set.
-* `grid_secondaries` - (Optional, Default: empty) - (Grid Member array) - The list with Grid members which are secondary servers for this group. See 'Grid Member array' below for details of attributes which can be set.
+* `external_primaries` - (Optional, Default: empty) - (External Server array) - A list of external primary servers. See 'External server array' below for attributes which can be set.
+* `external_secondaries` - (Optional, Default: empty) - (External Server array) - A list of external secondary servers. See 'External server array' below for attributes which can be set.
+* `grid_primary` - (Optional, Default: empty) - (Grid Member array) - The grid primary servers for this group. See 'Grid Member array' below for attributes which can be set.
+* `grid_secondaries` - (Optional, Default: empty) - (Grid Member array) - The list with Grid members which are secondary servers for this group. See 'Grid Member array' below for attributes which can be set.
 
 
 ### External Server Array attributes
@@ -73,4 +73,4 @@ The following arguments are supported:
 * `lead` - (Optional, Default: false) - (Boolean) - This flag controls whether the Grid lead secondary server performs zone transfers to non lead secondaries. This flag is ignored if the struct is specified as grid_member in an authoritative zone.
 * `name` - (Required, Default: none) - (String) - The grid member name.
 * `stealth` - (Optional, Default: false) - (Boolean) - This flag governs whether the specified Grid member is in stealth mode or not. If set to True, the member is in stealth mode.
-* `preferred_primaries` - (Optional, Default: none) - (External Server Array) - The primary preference list with Grid member names and/or External Server structs for this member. See 'External server array' above for details of attributes which can be set.
+* `preferred_primaries` - (Optional, Default: none) - (External Server Array) - The primary preference list with Grid member names and/or External Server structs for this member. See 'External server array' above for attributes which can be set.
