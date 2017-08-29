@@ -27,7 +27,7 @@ The following arguments are supported:
 
 * `name` - (Required, Default: none) - (String) - The name of the name server group
 * `comment` - (Optional, Default: empty) - (String) - Comment field
-* `delegate_to` - (Required, Default: none) - (External Server array) - The list of name servers to delegate to. See 'External server array' below for details of values which can be set.
+* `delegate_to` - (Required, Default: none) - (External Server array) - The list of name servers to delegate to. See 'External server array' below for details of attributes which can be set.
 
 
 ### External Server Array attributes
