@@ -1,4 +1,4 @@
-The Name Server Group Auth resource may be used to manage Name Server Groups for authoritative zones.
+The `infoblox_ns_group_auth` resource may be used to manage Name Server Groups for authoritative zones.
 
 **NOTE: resource is pending a fix and hasn't been merged into master yet**
 
