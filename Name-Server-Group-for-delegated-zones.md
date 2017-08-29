@@ -1,4 +1,4 @@
-The Name Server Group Delegation resource may be used to manage Name Server Groups for delegated zones.
+The `infoblox_ns_group_delegation` resource may be used to manage Name Server Groups for delegated zones.
 
 ## Example template
  
