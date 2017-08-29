@@ -1,4 +1,4 @@
-The Name Server Group for forwarding zones resource may be used to manage Name Server Groups for forwarding zones.
+The `infoblox_ns_group_forward` resource may be used to manage Name Server Groups for forwarding zones.
 
 ## Example template
  
