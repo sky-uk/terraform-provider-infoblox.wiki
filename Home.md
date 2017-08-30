@@ -7,6 +7,7 @@ Infoblox Resources
 * [Name Server Group for authoritative zones](https://github.com/sky-uk/terraform-provider-infoblox/wiki/Name-Server-Group-for-authoritative-zones)
 * [Name Server Group for delegated zones](https://github.com/sky-uk/terraform-provider-infoblox/wiki/Name-Server-Group-for-delegated-zones)
 * [Name Server Group for forwarding zones](https://github.com/sky-uk/terraform-provider-infoblox/wiki/Name-Server-Group-for-forwarding-zones)
+* [Name Server Group for stub zones](https://github.com/sky-uk/terraform-provider-infoblox/wiki/Name-Server-Group-for-stub-zones)
 * [Permission Resource](https://github.com/sky-uk/terraform-provider-infoblox/wiki/Permission-Resource)
 * [A Record Resource](https://github.com/sky-uk/terraform-provider-infoblox/wiki/A-Record)
 * [CNAME Record Resource](https://github.com/sky-uk/terraform-provider-infoblox/wiki/CNAME-Record)
