@@ -5,7 +5,7 @@ This resource allow to deploy MX records using terraform.
 Example template 
 
 ```
-resource "infoblox_mx_record" "testmx" {
+resource "infoblox_mx_record" "examplemx" {
   name = "testzone.example.com"
   comment = "this is a comment"
   disable = false
