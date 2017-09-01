@@ -18,3 +18,8 @@ The following arguments are supported:
 * `comment` - A comment on the record
 * `disable` - Is the record disabled
 * `ddns_principal` - The GSS-TSIG principal that owns this record
+* `ddns_protected` - Determines if the DDNS updates for this record are allowed or not
+* `mail_exchanger` - Mail exchanger name in FQDN format. This value can be in unicode format
+* `ttl` - The Time To Live (TTL) value for record. A 32-bit unsigned integer that represents the duration, in seconds, for which the record is valid (cached). Zero indicates that the record should not be cached.
+* `use_ttl` - Use flag for: ttl
+* `view`- The name of the DNS view in which the record resides.
