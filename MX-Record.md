@@ -6,7 +6,13 @@ Example template
 
 ```
 resource "infoblox_mx_record" "testmx" {
-name = "testzone.example.com"
+  name = "testzone.example.com"
+  comment = "this is a comment"
+  disable = false
+  mail_exchanger = "mx1.example.com"
+  ttl = 3600
+  use_ttl = true
+  view="default"
 }
 ```
 
