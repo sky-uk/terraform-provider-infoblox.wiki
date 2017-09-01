@@ -1,4 +1,5 @@
 **THIS PAGE IS A WORD IN PROGRESS**
+
 This resource allow to deploy MX records using terraform.
 
 Example template 
