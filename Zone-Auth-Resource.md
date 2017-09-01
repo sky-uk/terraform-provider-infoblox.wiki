@@ -101,6 +101,8 @@ The following arguments are supported:
 
 * `dns_integrity_member` - (Optional, Default = empty) - (String) - The Grid member that performs DNS integrity checks for this zone.
 
+* `use_external_primary` - (Optional, Default=false ) - (bool) - This boolean determines if the zone must use external primary name servers or not (if it's a secondary zone) , **it this value is changed from true to false, then you must remove any external primaries that you have defined previously.**
+
 * `external_primaries` - (Optional, default = empty) - ([]struct)) - The primary preference list with Grid member names and/or External Server structs for this member.
 
 * `external_secondaries` - (Optional, default = empty) - ([]struct) - The list of external secondary servers.
@@ -155,4 +157,3 @@ The following arguments are supported:
         + `tsigkeyname` - (Optional, Default = empty) - (String) - The name of the TSIG key. If 2.x TSIG compatibility is used, this is set to ‘tsig_xfer’ on retrieval, and ignored on insert or update.
         + `usetsigkeyname` - (Optional, Default = false) - (Bool) - Use flag for: "tsigkeyname"
  
-
