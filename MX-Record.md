@@ -1,4 +1,4 @@
-**THIS PAGE IS A WORD IN PROGRESS**
+**THIS PAGE IS A WORK IN PROGRESS**
 
 This resource allow to deploy MX records using terraform.
 
