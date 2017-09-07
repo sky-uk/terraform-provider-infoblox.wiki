@@ -15,4 +15,4 @@ The following arguments are supported:
 
 * `name` - (Required) - (String) - The name of the DNS View
 
-* `comment` - (Optional, Default: none) - (String) - The descriptive comment of the DNS View object.
+* `comment` - (Optional, Default: none) - (String) - The descriptive comment of the DNS View object. Max 64 characters.
