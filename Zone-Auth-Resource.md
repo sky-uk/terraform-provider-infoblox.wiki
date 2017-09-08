@@ -10,7 +10,7 @@ resource "infoblox_zone_auth" "paas_forward_zone" {
   dns_integrity_enable = true
   dns_integrity_member = "s1ins01.devops.int.ovp.bskyb.com"
   locked = false
-  soa_ttl = 1800
+  soa_default_ttl = 1800
   soa_negative_ttl = 1200
   soa_refresh = 300
   soa_retry = 130
