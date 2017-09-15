@@ -179,12 +179,12 @@ zone <ZONE>. {
   key <KEY_NAME>;
 }
 
-subnet 192.168.1.0 netmask 255.255.255.0 {
-range 192.168.1.20 192.168.1.30;
+subnet 192.168.X.0 netmask 255.255.255.0 {
+range 192.168.X.20 192.168.X.30;
 option domain-name-servers <DNS SERVER>;
 option domain-name "<ZONE>";
-option routers 192.168.1.1;
-option broadcast-address 192.168.1.255;
+option routers 192.168.X.1;
+option broadcast-address 192.168.X.255;
 default-lease-time 600;
 max-lease-time 7200;
 }
