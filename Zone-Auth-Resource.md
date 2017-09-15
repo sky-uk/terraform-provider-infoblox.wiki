@@ -157,3 +157,40 @@ The following arguments are supported:
         + `tsig_key_name` - (Optional, Default = empty) - (String) - The name of the TSIG key. If 2.x TSIG compatibility is used, this is set to ‘tsig_xfer’ on retrieval, and ignored on insert or update.
         + `use_tsig_key_name` - (Optional, Default = false) - (Bool) - Use flag for: "tsigkeyname"
  
+
+**Notes on ddns updates : **
+
+If the goal is to use HMAC-SHA256 the  you should be aware that support for TSIG keys signed using HMAC-SHA256 was only added in dhcpd version 4.2.8 , and Centos 7 only ships 4.2.5  https://kb.isc.org/article/AA-01243/0/DHCP-4.2.8b1-Release-Notes.html , so I would suggest using the latest Ubuntu for dhcp server, the following example dhcpd.conf works when updating a Infoblox dns Zone 
+
+```
+default-lease-time 600;
+max-lease-time 7200;
+
+ddns-updates on;
+ddns-update-style interim;
+ignore client-updates;
+update-static-leases on;
+
+
+log-facility local7;
+
+zone <ZONE>. {
+  primary <PRIMARY_DNS_SERVER>;
+  key <KEY_NAME>;
+}
+
+subnet 192.168.1.0 netmask 255.255.255.0 {
+range 192.168.1.20 192.168.1.30;
+option domain-name-servers <DNS SERVER>;
+option domain-name "<ZONE>";
+option routers 192.168.1.1;
+option broadcast-address 192.168.1.255;
+default-lease-time 600;
+max-lease-time 7200;
+}
+
+key <KEY_NAME> {
+        algorithm HMAC-SHA256;
+        secret "<KEY>";
+};
+```
