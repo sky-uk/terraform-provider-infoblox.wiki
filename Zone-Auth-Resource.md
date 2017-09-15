@@ -23,7 +23,7 @@ resource "infoblox_zone_auth" "paas_forward_zone" {
       {
         type = "tsigac"
         tsig_key = "0jnu3SdsMvzzlmTDPYTceA=="
-        tsig_key_algorithm = "HMAC-SHA256"
+        tsig_key_alg = "HMAC-SHA256"
         tsig_key_name = "abc.key"
         use_tsig_key_name = true
       },
@@ -63,7 +63,7 @@ resource "infoblox_zone_auth" "paas_reverse_zone" {
       {
         type = "tsigac"
         tsig_key = "0jnu3SdsMvzzlmTDPYTceA=="
-        tsig_key_algorithm = "HMAC-SHA256"
+        tsig_key_alg = "HMAC-SHA256"
         tsig_key_name = "test.key"
         use_tsig_key_name = true
       },
