@@ -143,7 +143,7 @@ The following arguments are supported:
         + `permission` - (String) - The permission to use for this address. Allowed values = ALLOW or DENY
     - `tsigac`:
         + `tsig_key` - (Optional, Default = empty) - (String) - A generated TSIG key. If the external primary server is a NIOS appliance running DNS One 2.x code, this can be set to :2xCOMPAT.
-        + `tsig_key_algorithm` - (Optional, Default = "HMAC-MD5")- (String) - The TSIG key algorithm. Accepted values are: "HMAC-MD5" or "HMAC-SHA256"
+        + `tsig_key_alg` - (Optional, Default = "HMAC-MD5")- (String) - The TSIG key algorithm. Accepted values are: "HMAC-MD5" or "HMAC-SHA256"
         + `tsig_key_name` - (Optional, Default = empty) - (String) - The name of the TSIG key. If 2.x TSIG compatibility is used, this is set to ‘tsig_xfer’ on retrieval, and ignored on insert or update.
         + `use_tsig_key_name` - (Optional, Default = false) - (Bool) - Use flag for: "tsig_key_name"
  
@@ -153,7 +153,7 @@ The following arguments are supported:
         + `permission` - (String) - The permission to use for this address. Allowed values = ALLOW or DENY
     - `tsigac`:
         + `tsig_key` - (Optional, Default = empty) - (String) - A generated TSIG key. If the external primary server is a NIOS appliance running DNS One 2.x code, this can be set to :2xCOMPAT.
-        + `tsig_key_algorithm` - (Optional, Default = "HMAC-MD5")- (String) - The TSIG key algorithm. Accepted values are: "HMAC-MD5" or "HMAC-SHA256"
+        + `tsig_key_alg` - (Optional, Default = "HMAC-MD5")- (String) - The TSIG key algorithm. Accepted values are: "HMAC-MD5" or "HMAC-SHA256"
         + `tsig_key_name` - (Optional, Default = empty) - (String) - The name of the TSIG key. If 2.x TSIG compatibility is used, this is set to ‘tsig_xfer’ on retrieval, and ignored on insert or update.
         + `use_tsig_key_name` - (Optional, Default = false) - (Bool) - Use flag for: "tsigkeyname"
  
