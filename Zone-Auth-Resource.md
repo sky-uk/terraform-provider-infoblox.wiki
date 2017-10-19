@@ -16,24 +16,24 @@ resource "infoblox_zone_auth" "paas_forward_zone" {
   soa_retry = 130
   allow_update = [
       {
-        type = "addressac"
+        _struct = "addressac"
         address = "192.168.234.11"
         permission = "DENY"
       },
       {
-        type = "tsigac"
+        _struct = "tsigac"
         tsig_key = "0jnu3SdsMvzzlmTDPYTceA=="
         tsig_key_alg = "HMAC-SHA256"
         tsig_key_name = "abc.key"
         use_tsig_key_name = true
       },
       {
-        type = "addressac"
+        _struct = "addressac"
         address = "192.168.101.11"
         permission = "ALLOW"
       },
       {
-        type = "addressac"
+        _struct = "addressac"
         address = "192.168.111.10"
         permission = "ALLOW"
       },
