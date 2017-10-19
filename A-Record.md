@@ -3,7 +3,7 @@ The A_Record resource allows for the creation and management of a A_Record on in
 ```terra
 resource "infoblox_arecord" "a_record_demo" {
        name = "craigtest.test-ovp.bskyb.com"
-       address = "127.0.0.1"
+       ipv4addr = "127.0.0.1"
        ttl = 500
        use_ttl = true
 }
